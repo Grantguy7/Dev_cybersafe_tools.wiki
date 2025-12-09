@@ -55,4 +55,4 @@ Farum Nexus, fondée en **2018** à **Saint-Étienne**, est une entreprise techn
 | :--- | :--- |
 | **Siège Social** | 12, Rue de l'Innovation, 42000 Saint-Étienne, France |
 | **Site Web** | `[]` |
-| **Carrières** | Consultez nos offres sur `[https://farumnexus.my.canva.site/]` |
+| **Carrières** | Consultez nos offres sur `https://farumnexus.my.canva.site/` |
