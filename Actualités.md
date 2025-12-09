@@ -1,9 +1,3 @@
-# Farum Nexus Wiki
-
-## À propos
-
-Farum Nexus, fondée en 2018 à Saint-etienne, est une entreprise technologique spécialisée dans l'automatisation industrielle, l'analyse de données et la cybersécurité. Nous développons des solutions innovantes pour optimiser les processus industriels et soutenir la transformation numérique à l'échelle mondiale.
-
 ## Recrutement
 
 Nous recherchons des talents motivés pour rejoindre notre équipe.
